@@ -6,7 +6,7 @@
 An offline-first, bilingual (**Persian + English**) AI meeting assistant that transcribes live conversations, handles inline English code-switching, separates speakers, and generates structured meeting minutes — **100% locally on your device**.
 
 ![License: BUSL-1.1](https://img.shields.io/badge/License-BUSL--1.1-blue.svg)
-![Version: 1.0.0](https://img.shields.io/badge/Version-1.0.0-emerald.svg)
+![Version: 0.1.0](https://img.shields.io/badge/Version-0.1.0-emerald.svg)
 ![Platform: Web | Windows | Android](https://img.shields.io/badge/Platform-Web%20%7C%20Windows%20%7C%20Android-slate.svg)
 ![Privacy: Offline-First](https://img.shields.io/badge/Privacy-Offline--First-indigo.svg)
 

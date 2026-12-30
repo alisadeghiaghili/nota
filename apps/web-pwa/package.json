@@ -1,6 +1,6 @@
 {
   "name": "@meeting-ast/web-pwa",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -8,10 +8,10 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@meeting-ast/shared-types": "1.0.0",
-    "@meeting-ast/core-asr": "1.0.0",
-    "@meeting-ast/minutes-ai": "1.0.0",
-    "@meeting-ast/ui": "1.0.0",
+    "@meeting-ast/shared-types": "0.1.0",
+    "@meeting-ast/core-asr": "0.1.0",
+    "@meeting-ast/minutes-ai": "0.1.0",
+    "@meeting-ast/ui": "0.1.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
