@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <title>Nota Overlay</title>
+  <style>
+    * { box-sizing: border-box; font-family: system-ui, 'Vazirmatn', sans-serif; }
+    body {
+      margin: 0;
+      padding: 8px;
+      background: transparent;
+      color: #f8fafc;
+      user-select: none;
+    }
+    .card {
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 14px;
+      padding: 10px 12px;
+      backdrop-filter: blur(12px);
+      -webkit-app-region: drag;
+    }
+    .top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-size: 11px;
+    }
+    .btns { display: flex; gap: 6px; -webkit-app-region: no-drag; }
+    button {
+      border: none;
+      border-radius: 8px;
+      padding: 4px 8px;
+      font-size: 11px;
+      cursor: pointer;
+      color: #fff;
+      background: #334155;
+    }
+    button.rec { background: #dc2626; }
+    button.bm { background: #d97706; }
+    .text {
+      font-size: 12px;
+      line-height: 1.5;
+      max-height: 62px;
+      overflow: hidden;
+      unicode-bidi: plaintext;
+      text-align: start;
+      color: #e2e8f0;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="top">
+      <span id="status">● آماده | FA</span>
+      <div class="btns">
+        <button class="bm" onclick="window.meetingOverlayBridge.sendAction('bookmark')">★ نشانه</button>
+        <button class="rec" id="recBtn" onclick="window.meetingOverlayBridge.sendAction('toggle-record')">شروع / توقف</button>
+        <button onclick="window.meetingOverlayBridge.sendAction('focus-main')">پنجره اصلی</button>
+      </div>
+    </div>
+    <div class="text" id="caption" dir="auto">در انتظار شروع صحبت...</div>
+  </div>
+  <script>
+    window.meetingOverlayBridge?.onState((s) => {
+      const m = Math.floor((s.durationSec || 0) / 60).toString().padStart(2, '0');
+      const sec = Math.floor((s.durationSec || 0) % 60).toString().padStart(2, '0');
+      document.getElementById('status').textContent =
+        (s.recording ? '🔴 ' + m + ':' + sec : '⚪ متوقف') + ' · ' + (s.lang || 'fa').toUpperCase();
+      if (s.lastText) document.getElementById('caption').textContent = s.lastText;
+    });
+  </script>
+</body>
+</html>

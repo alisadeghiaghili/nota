@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build outputs
+dist/
+release/
+out/
+build/
+*.tsbuildinfo
+
+# Downloaded large ML models and WASM binaries (run `npm run fetch:assets`)
+models/*.gz
+packages/core-asr/wasm/*.wasm
+
+# Android generated platform files
+apps/android/android/
+apps/android/ios/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo

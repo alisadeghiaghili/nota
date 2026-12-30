@@ -1,0 +1,19 @@
+{
+  "name": "نُتا (Nota) — دستیار هوشمند جلسات",
+  "short_name": "Nota",
+  "description": "تو گفتگو کن، نُتا می‌نویسه. رونویسی زنده و صورت‌جلسه هوشمند فارسی و انگلیسی کاملاً آفلاین",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0f172a",
+  "dir": "rtl",
+  "lang": "fa",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

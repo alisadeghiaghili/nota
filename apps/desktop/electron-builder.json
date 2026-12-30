@@ -1,0 +1,30 @@
+{
+  "appId": "com.nota.desktop",
+  "productName": "Nota",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "dist/**/*",
+    "overlay.html"
+  ],
+  "extraResources": [
+    {
+      "from": "../../models",
+      "to": "models",
+      "filter": ["*.gz"]
+    },
+    {
+      "from": "../../packages/core-asr/wasm",
+      "to": "wasm",
+      "filter": ["*.wasm"]
+    },
+    {
+      "from": "../web-pwa/dist",
+      "to": "web"
+    }
+  ],
+  "win": {
+    "target": ["nsis", "portable"]
+  }
+}
